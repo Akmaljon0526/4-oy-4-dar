@@ -1,0 +1,128 @@
+body {
+   font-family: Arial, sans-serif;
+   margin: 0;
+   padding: 0;
+   color: #333;
+}
+
+.navbar {
+   display: flex;
+   justify-content: space-between;
+   padding: 20px 50px;
+   background: #fff;
+   align-items: center;
+}
+
+.navbar .logo {
+   font-weight: bold;
+   font-size: 20px;
+}
+
+.navbar nav a {
+   margin: 0 10px;
+   text-decoration: none;
+   color: #333;
+}
+
+.cta-btn {
+   background: #f25f3a;
+   color: white;
+   border: none;
+   padding: 10px 20px;
+   border-radius: 20px;
+   cursor: pointer;
+}
+
+.main-section {
+   padding: 60px 50px;
+   text-align: center;
+}
+
+.intro {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.intro .text h1 {
+   font-size: 36px;
+   max-width: 400px;
+}
+
+.phone {
+   background: #e0e0e0;
+   padding: 40px 20px;
+   border-radius: 30px;
+   width: 200px;
+   text-align: center;
+}
+
+.phone .time {
+   font-size: 24px;
+   font-weight: bold;
+}
+
+.phone .notif {
+   margin-top: 20px;
+   background: #fff;
+   padding: 10px;
+   border-radius: 10px;
+   font-size: 14px;
+}
+
+.code-implementation {
+   display: flex;
+   justify-content: center;
+   align-items: flex-start;
+   margin-top: 60px;
+   gap: 40px;
+}
+
+.code-block {
+   background: #1e1e1e;
+   color: #00ff00;
+   padding: 20px;
+   border-radius: 10px;
+   font-family: monospace;
+   width: 300px;
+   text-align: left;
+}
+
+.easy-impl {
+   max-width: 300px;
+   text-align: left;
+}
+
+.features {
+   display: flex;
+   justify-content: center;
+   margin-top: 80px;
+   gap: 50px;
+}
+
+.feature {
+   padding: 20px;
+   border-radius: 10px;
+   background: #f0f0f0;
+   cursor: pointer;
+}
+
+.feature.active {
+   background: #d1e9ff;
+   border-bottom: 4px solid #0077ff;
+}
+
+.footer {
+   background: #1d1d1d;
+   color: white;
+   padding: 40px 50px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.footer a {
+   color: white;
+   text-decoration: none;
+   margin: 0 10px;
+}
